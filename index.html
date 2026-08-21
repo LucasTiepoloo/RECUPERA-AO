@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Card de apresentação do jogo fictício Nebula Run.">
+  <title>Nebula Run | Card do jogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Nebula Run, início">
+      <span class="brand-mark" aria-hidden="true">NR</span>
+      <span>NEBULA RUN</span>
+    </a>
+    <span class="edition">Edição 01 · Indie game</span>
+  </header>
+
+  <main id="inicio">
+    <section class="game-card" aria-labelledby="game-title">
+      <div class="game-visual" aria-label="Ilustração abstrata de um planeta e uma nave no espaço" role="img">
+        <span class="visual-label">setor 07 / órbita livre</span>
+        <div class="planet planet-large"></div>
+        <div class="planet planet-small"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="ship" aria-hidden="true">
+          <span class="ship-window"></span>
+        </div>
+        <span class="visual-coordinate">23° 41' N<br>08° 12' L</span>
+      </div>
+
+      <div class="game-content">
+        <p class="eyebrow">Explore o desconhecido</p>
+        <h1 id="game-title">Nebula<br><em>Run</em></h1>
+        <p class="game-description">Uma aventura espacial contemplativa sobre mapas perdidos, escolhas corajosas e o caminho de volta para casa.</p>
+
+        <div class="game-meta" aria-label="Informações do jogo">
+          <div>
+            <span class="meta-label">Gênero</span>
+            <strong>Exploração</strong>
+          </div>
+          <div>
+            <span class="meta-label">Plataforma</span>
+            <strong>PC · Console</strong>
+          </div>
+          <div>
+            <span class="meta-label">Lançamento</span>
+            <strong>Outono, 2026</strong>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="primary-button" id="details-button" type="button" aria-expanded="false" aria-controls="details">
+            Ver detalhes <span aria-hidden="true">+</span>
+          </button>
+          <button class="like-button" id="like-button" type="button" aria-label="Adicionar Nebula Run à sua lista">
+            <span aria-hidden="true">☆</span> <span id="like-count">128</span>
+          </button>
+        </div>
+
+        <div class="details" id="details" hidden>
+          <p><strong>Seu objetivo:</strong> atravesse a nebulosa, decifre sinais antigos e decida quais memórias levará para a próxima galáxia.</p>
+          <ul>
+            <li>Campanha para um jogador</li>
+            <li>Trilha sonora dinâmica</li>
+            <li>Finais moldados pelas escolhas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-label="Frase do jogo">
+      <span class="quote-line"></span>
+      <p>“Todo horizonte esconde uma nova rota.”</p>
+      <span class="quote-line"></span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Projeto conceitual · Nebula Run</span>
+    <span>feito para quem ainda olha para cima</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
